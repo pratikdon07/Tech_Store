@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | TechStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+
+        <div class="logo">
+            <img src="logo.jpeg" alt="TechStore Logo" width="50" height="50">
+            <h2>TechStore</h2>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="products.html">Products</a>
+            <a href="services.html">Services</a>
+            <a href="location.html">Location</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+        </div>
+    </div>
+
+    <section class="page-box">
+        <h2>Your Cart</h2>
+        <div id="cartItems"></div>
+        <p class="total">Total: <strong id="cartTotal">$0</strong></p>
+        <a id="checkoutLink" href="checkout.html" class="shop-btn">Proceed to Checkout</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Pranil Shrestha. All Rights Reserved.</p>
+    </footer>
+    <script src="js/app.js"></script>
+</body>
+</html>

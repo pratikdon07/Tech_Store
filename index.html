@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+
+        <div class="logo">
+            <img src="logo.jpeg" alt="TechStore Logo" width="50" height="50">
+            <h2>TechStore</h2>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="products.html">Products</a>
+            <a href="services.html">Services</a>
+            <a href="location.html">Location</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+        </div>
+
+        <a href="login.html" class="btn">Login</a>
+
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to TechStore</h1>
+        <p>Your one-stop shop for Computers, Laptops and Accessories.</p>
+        <a href="products.html" class="shop-btn">Shop Now</a>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+
+        <h2>Our Products</h2>
+
+        <div class="product">
+
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="m4.jpeg"
+                     alt="MacBook Air 13-inch M5"
+                     onclick="viewProduct(1)">
+
+                <h3>MacBook Air 13-inch (M5 Chip)</h3>
+                <p>$1,099</p>
+
+                <button onclick="addToCart(1)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <img src="m42.jpeg"
+                     alt="MacBook Air 15-inch M5"
+                     onclick="viewProduct(2)">
+
+                <h3>MacBook Air 15-inch (M5 Chip)</h3>
+                <p>$1,299</p>
+
+                <button onclick="addToCart(2)">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>📍 Kathmandu, Nepal</p>
+        <p>📞 +977 9767394129</p>
+        <p>✉️ Pranilstore@email.com</p>
+        <p>&copy; 2026 Pranil Shrestha. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+
+</body>
+</html>
